@@ -1,0 +1,23 @@
+{
+  "complaint_terms": [
+    "bad", "broken", "cannot", "can't", "crash", "crashes", "crashing",
+    "delayed", "did not", "does not", "doesn't", "error", "failed", "failure",
+    "freezes", "frozen", "issue", "late", "missing", "never", "not able",
+    "not delivered", "not loading", "not received", "not refunded", "not working",
+    "poor", "problem", "slow", "stuck", "unable", "waiting", "wrong"
+  ],
+  "themes": {
+    "payments": [
+      "payment", "paid", "charge", "charged", "deducted", "checkout", "transaction",
+      "card", "upi", "wallet", "order failed"
+    ],
+    "login": ["login", "log in", "sign in", "signin", "otp", "password", "account"],
+    "delivery": ["delivery", "deliver", "delivered", "courier", "shipment", "tracking", "order"],
+    "refunds": ["refund", "reimburse", "money back", "reversal"],
+    "app performance": [
+      "crash", "crashes", "crashing", "slow", "lag", "freeze", "freezes", "loading",
+      "load", "bug", "bugs", "stuck", "performance"
+    ],
+    "other": []
+  }
+}
